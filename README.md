@@ -24,29 +24,29 @@ nunomaduro/collision ^8.6 — красивый вывод ошибок/трей�
 
 phpunit/phpunit ^11.5.3 — фреймворк модульного тестирования.</p>
 <h2>Что в директории config/</h2>
-<p>Конфиги приложения: app.php 
+<p>Конфиги приложения: app.php - название, таймзона, провайдеры
 
-auth.php
+auth.php - аутентификация
 
-broadcasting.php 
+broadcasting.php - трансляция событий
 
-cache.php 
+cache.php - кеш
 
-database.php 
+database.php - БД и подключения
 
-filesystems.php
+filesystems.php - локальные/облачные диски
 
-logging.php 
+logging.php - логирование
 
-mail.php
+mail.php - почта
 
-queue.php 
+queue.php - очереди
 
-services.php 
+services.php - внешние сервисы/ключи
 
-session.php 
+session.php - сессии
 
-view.php</p>
+view.php - шаблоны Blade</p>
 <h2> Где хранится бизнес-логика?</h2>
 <p>В директории app/: контроллеры (app/Http/Controllers), модели (app/Models), сервисы и прочие классы доменной логики.</p>
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
